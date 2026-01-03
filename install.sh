@@ -84,6 +84,7 @@ main() {
         "src/lib/init.sh:Başlatma modülü"
         "src/lib/common.sh:Ortak araçlar"
         "src/lib/package-manager.sh:Paket yöneticisi tespiti"
+        "src/lib/core.sh:Performans ve optimizasyon kütüphanesi"
         "src/config/colors.sh:Renk tanımlamaları"
         "src/config/php-versions.sh:PHP yapılandırması"
         "src/config/banner.sh:Banner gösterimi"
@@ -93,6 +94,7 @@ main() {
         "src/modules/go.sh:Go kurulum modülü"
         "src/modules/ai-cli.sh:AI CLI araçları"
         "src/modules/ai-frameworks.sh:AI framework'leri"
+        "src/modules/profiles.sh:AI profil sistemi"
         "src/modules/quickstart.sh:Quick Start modu"
         "src/modules/menus.sh:Menü sistemi"
     )
